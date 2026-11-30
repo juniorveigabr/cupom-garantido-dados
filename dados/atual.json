@@ -2,129 +2,129 @@
  "fonte": "Cupom Garantido",
  "pagina": "https://cupomgarantido.com.br/numeros/",
  "comoContamos": "Confirmado = o mesmo código encontrado em duas fontes ou mais. O site não testa o cupom no carrinho da loja.",
- "em": "2026-11-23T18:17:02.046Z",
- "cupons": 2556,
- "lojas": 150,
- "lojasComCupom": 119,
- "confirmados": 840,
- "confirmadosEm3": 265,
- "pctConfirmados": 33,
- "novos7": 251,
- "expirados30": 386,
+ "em": "2026-11-30T21:17:02.109Z",
+ "cupons": 2644,
+ "lojas": 160,
+ "lojasComCupom": 120,
+ "confirmados": 844,
+ "confirmadosEm3": 262,
+ "pctConfirmados": 32,
+ "novos7": 369,
+ "expirados30": 429,
  "expiradosNoTeto": true,
- "retirados": 21,
+ "retirados": 22,
  "tipos": [
   {
    "chave": "pct",
    "nome": "Desconto em porcentagem",
-   "cupons": 1798
+   "cupons": 1834
   },
   {
    "chave": "frete",
    "nome": "Frete grátis",
-   "cupons": 84
+   "cupons": 79
   },
   {
    "chave": "primeira",
    "nome": "Primeira compra",
-   "cupons": 170
+   "cupons": 167
   },
   {
    "chave": "app",
    "nome": "Para usar no aplicativo",
-   "cupons": 151
+   "cupons": 149
   }
  ],
  "categorias": [
   {
    "nome": "Varejo",
    "slug": "varejo",
-   "lojas": 18,
-   "cupons": 650,
-   "confirmados": 174
-  },
-  {
-   "nome": "Perfumaria e Beleza",
-   "slug": "perfumaria-e-beleza",
-   "lojas": 11,
-   "cupons": 365,
-   "confirmados": 113
+   "lojas": 16,
+   "cupons": 708,
+   "confirmados": 173
   },
   {
    "nome": "Moda e Acessórios",
    "slug": "moda-e-acessorios",
    "lojas": 21,
-   "cupons": 353,
-   "confirmados": 152
+   "cupons": 365,
+   "confirmados": 154
+  },
+  {
+   "nome": "Perfumaria e Beleza",
+   "slug": "perfumaria-e-beleza",
+   "lojas": 11,
+   "cupons": 357,
+   "confirmados": 108
   },
   {
    "nome": "Farmácias e Drogarias",
    "slug": "farmacias-e-drogarias",
    "lojas": 8,
-   "cupons": 203,
-   "confirmados": 79
+   "cupons": 193,
+   "confirmados": 69
   },
   {
    "nome": "Esporte e Moda Esportiva",
    "slug": "esporte-e-moda-esportiva",
    "lojas": 8,
-   "cupons": 168,
-   "confirmados": 88
+   "cupons": 183,
+   "confirmados": 94
   },
   {
    "nome": "Lojas Internacionais",
    "slug": "lojas-internacionais",
    "lojas": 2,
-   "cupons": 108,
-   "confirmados": 16
+   "cupons": 109,
+   "confirmados": 19
   },
   {
    "nome": "Lojas de Fábrica ou de Marca",
    "slug": "lojas-de-fabrica-ou-de-marca",
    "lojas": 2,
-   "cupons": 91,
-   "confirmados": 36
+   "cupons": 103,
+   "confirmados": 44
   },
   {
    "nome": "Moda Feminina",
    "slug": "moda-feminina",
    "lojas": 2,
-   "cupons": 84,
+   "cupons": 83,
    "confirmados": 33
   },
   {
    "nome": "Cuidados com o Cabelo",
    "slug": "cuidados-com-o-cabelo",
    "lojas": 2,
-   "cupons": 61,
+   "cupons": 60,
    "confirmados": 19
   },
   {
    "nome": "Petshops e Animais",
    "slug": "petshops-e-animais",
    "lojas": 2,
-   "cupons": 57,
+   "cupons": 60,
    "confirmados": 21
   },
   {
    "nome": "Máquinas e Ferramentas",
    "slug": "maquinas-e-ferramentas",
    "lojas": 3,
-   "cupons": 52,
+   "cupons": 54,
    "confirmados": 16
   },
   {
    "nome": "Passagem de Ônibus",
    "slug": "passagem-de-onibus",
    "lojas": 2,
-   "cupons": 51,
-   "confirmados": 24
+   "cupons": 53,
+   "confirmados": 23
   },
   {
    "nome": "Futebol, Camisas e Chuteiras",
    "slug": "futebol-camisas-e-chuteiras",
    "lojas": 1,
-   "cupons": 48,
+   "cupons": 52,
    "confirmados": 25
   },
   {
@@ -135,39 +135,32 @@
    "confirmados": 10
   },
   {
+   "nome": "Informática e Acessórios",
+   "slug": "informatica-e-acessorios",
+   "lojas": 5,
+   "cupons": 34,
+   "confirmados": 10
+  },
+  {
    "nome": "Moda Masculina",
    "slug": "moda-masculina",
    "lojas": 1,
-   "cupons": 35,
+   "cupons": 34,
    "confirmados": 16
   },
   {
    "nome": "Presentes Criativos",
    "slug": "presentes-criativos",
    "lojas": 1,
-   "cupons": 33,
-   "confirmados": 4
-  },
-  {
-   "nome": "Informática e Acessórios",
-   "slug": "informatica-e-acessorios",
-   "lojas": 3,
-   "cupons": 29,
-   "confirmados": 10
+   "cupons": 34,
+   "confirmados": 5
   },
   {
    "nome": "Móveis e Ambientes",
    "slug": "moveis-e-ambientes",
-   "lojas": 7,
-   "cupons": 26,
+   "lojas": 6,
+   "cupons": 25,
    "confirmados": 0
-  },
-  {
-   "nome": "Aluguel de Carros",
-   "slug": "aluguel-de-carros",
-   "lojas": 2,
-   "cupons": 19,
-   "confirmados": 1
   },
   {
    "nome": "Joias, Semijoias e Bijoux",
@@ -177,11 +170,11 @@
    "confirmados": 1
   },
   {
-   "nome": "Alimentos e Bebidas",
-   "slug": "alimentos-e-bebidas",
-   "lojas": 4,
-   "cupons": 12,
-   "confirmados": 0
+   "nome": "Aluguel de Carros",
+   "slug": "aluguel-de-carros",
+   "lojas": 2,
+   "cupons": 18,
+   "confirmados": 1
   },
   {
    "nome": "Geek, Desenhos, Quadrinhos e Álbum de Figurinhas",
@@ -202,6 +195,27 @@
    "slug": "roupas-para-bebes",
    "lojas": 1,
    "cupons": 5,
+   "confirmados": 1
+  },
+  {
+   "nome": "Viagens e Turismo",
+   "slug": "viagens-e-turismo",
+   "lojas": 1,
+   "cupons": 5,
+   "confirmados": 0
+  },
+  {
+   "nome": "Alimentos e Bebidas",
+   "slug": "alimentos-e-bebidas",
+   "lojas": 4,
+   "cupons": 4,
+   "confirmados": 0
+  },
+  {
+   "nome": "Automotivo",
+   "slug": "automotivo",
+   "lojas": 4,
+   "cupons": 4,
    "confirmados": 0
   },
   {
@@ -221,7 +235,7 @@
   {
    "nome": "Infantil e Brinquedos",
    "slug": "infantil-e-brinquedos",
-   "lojas": 2,
+   "lojas": 3,
    "cupons": 4,
    "confirmados": 0
   },
@@ -230,20 +244,6 @@
    "slug": "outros",
    "lojas": 3,
    "cupons": 4,
-   "confirmados": 0
-  },
-  {
-   "nome": "Automotivo",
-   "slug": "automotivo",
-   "lojas": 3,
-   "cupons": 3,
-   "confirmados": 0
-  },
-  {
-   "nome": "Viagens e Turismo",
-   "slug": "viagens-e-turismo",
-   "lojas": 1,
-   "cupons": 2,
    "confirmados": 0
   },
   {
@@ -258,62 +258,62 @@
   {
    "nome": "Mercado Livre",
    "url": "https://cupomgarantido.com.br/cupom-desconto-mercado-livre/",
-   "cupons": 156,
-   "confirmados": 25
+   "cupons": 162,
+   "confirmados": 31
   },
   {
    "nome": "Magalu",
    "url": "https://cupomgarantido.com.br/cupom-desconto-magazine-luiza/",
-   "cupons": 98,
+   "cupons": 125,
    "confirmados": 30
-  },
-  {
-   "nome": "AliExpress",
-   "url": "https://cupomgarantido.com.br/cupom-desconto-aliexpress/",
-   "cupons": 90,
-   "confirmados": 15
-  },
-  {
-   "nome": "Época Cosméticos",
-   "url": "https://cupomgarantido.com.br/cupom-desconto-epoca-cosmeticos/",
-   "cupons": 84,
-   "confirmados": 17
-  },
-  {
-   "nome": "Beleza na Web",
-   "url": "https://cupomgarantido.com.br/cupom-desconto-beleza-na-web/",
-   "cupons": 83,
-   "confirmados": 15
   },
   {
    "nome": "Amazon",
    "url": "https://cupomgarantido.com.br/cupom-desconto-amazon-brasil/",
-   "cupons": 81,
-   "confirmados": 32
+   "cupons": 98,
+   "confirmados": 29
   },
   {
-   "nome": "Fast Shop",
-   "url": "https://cupomgarantido.com.br/cupom-desconto-fast-shop/",
-   "cupons": 70,
-   "confirmados": 35
+   "nome": "AliExpress",
+   "url": "https://cupomgarantido.com.br/cupom-desconto-aliexpress/",
+   "cupons": 91,
+   "confirmados": 18
+  },
+  {
+   "nome": "Beleza na Web",
+   "url": "https://cupomgarantido.com.br/cupom-desconto-beleza-na-web/",
+   "cupons": 86,
+   "confirmados": 12
+  },
+  {
+   "nome": "Época Cosméticos",
+   "url": "https://cupomgarantido.com.br/cupom-desconto-epoca-cosmeticos/",
+   "cupons": 80,
+   "confirmados": 15
   },
   {
    "nome": "Netshoes",
    "url": "https://cupomgarantido.com.br/cupom-desconto-netshoes/",
-   "cupons": 67,
-   "confirmados": 35
+   "cupons": 79,
+   "confirmados": 39
   },
   {
-   "nome": "Boticário",
-   "url": "https://cupomgarantido.com.br/cupom-desconto-o-boticario/",
-   "cupons": 64,
-   "confirmados": 29
+   "nome": "Fast Shop",
+   "url": "https://cupomgarantido.com.br/cupom-desconto-fast-shop/",
+   "cupons": 74,
+   "confirmados": 33
   },
   {
-   "nome": "Shopee 11.11",
+   "nome": "Shopee",
    "url": "https://cupomgarantido.com.br/cupom-desconto-shopee/",
-   "cupons": 63,
+   "cupons": 65,
    "confirmados": 5
+  },
+  {
+   "nome": "SheIn",
+   "url": "https://cupomgarantido.com.br/cupom-desconto-shein/",
+   "cupons": 61,
+   "confirmados": 24
   }
  ],
  "porDia": [
@@ -599,9 +599,51 @@
   },
   {
    "dia": "2026-11-23",
-   "cupons": 2556,
-   "confirmados": 840,
+   "cupons": 2563,
+   "confirmados": 825,
    "lojas": 119
+  },
+  {
+   "dia": "2026-11-24",
+   "cupons": 2556,
+   "confirmados": 834,
+   "lojas": 119
+  },
+  {
+   "dia": "2026-11-25",
+   "cupons": 2586,
+   "confirmados": 847,
+   "lojas": 120
+  },
+  {
+   "dia": "2026-11-26",
+   "cupons": 2633,
+   "confirmados": 873,
+   "lojas": 119
+  },
+  {
+   "dia": "2026-11-27",
+   "cupons": 2690,
+   "confirmados": 873,
+   "lojas": 121
+  },
+  {
+   "dia": "2026-11-28",
+   "cupons": 2685,
+   "confirmados": 853,
+   "lojas": 117
+  },
+  {
+   "dia": "2026-11-29",
+   "cupons": 2683,
+   "confirmados": 841,
+   "lojas": 117
+  },
+  {
+   "dia": "2026-11-30",
+   "cupons": 2644,
+   "confirmados": 844,
+   "lojas": 120
   }
  ]
 }
